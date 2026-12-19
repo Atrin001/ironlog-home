@@ -1,0 +1,8 @@
+# Local workout exports and build artifacts
+*.json
+*.apk
+*.jks
+*.keystore
+.env*
+.openai/
+node_modules/
